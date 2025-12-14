@@ -1,0 +1,14 @@
+# ============================
+#   DÉBUT DE L'ARBRE
+# ============================
+@Set%test:"aaa"
+@VisualTree:"Y"
+-
+
+<"start", title:"Démarrage console">
+    {I,"Ceci est un test"}+{B,"%1"}
+    | title:"%test", color:"green" | = "err"
+    | title:"Non", color:"red" | = "nopower"
+-
+# ============================
+

@@ -1,0 +1,42 @@
+{
+ "_internal": {
+  "start": "start",
+  "visual_tree": true,
+  "locale": "en_US"
+ },
+ "start": {
+  "type": "question",
+  "args": {
+   "back_button": false,
+   "image_url": "",
+   "title": "Démarrage console"
+  },
+  "text": "\u003cspan class=\"IDT_tag_bold\" style=\"--IDT-bold: 700;\"\u003e\u003cspan class=\"IDT_tag_italic\"\u003eCeci est un test\u003c/span\u003e\u003c/span\u003e\n",
+  "answers": [
+   {
+    "args": {
+     "border-color": "border-green",
+     "color": "green",
+     "color_preset": "none",
+     "hover-border-color": "hover-border-green",
+     "hover-color": "hover-green",
+     "icon": "",
+     "title": "aaa"
+    },
+    "to": "err"
+   },
+   {
+    "args": {
+     "border-color": "border-green",
+     "color": "red",
+     "color_preset": "none",
+     "hover-border-color": "hover-border-green",
+     "hover-color": "hover-green",
+     "icon": "",
+     "title": "Non"
+    },
+    "to": "nopower"
+   }
+  ]
+ }
+}

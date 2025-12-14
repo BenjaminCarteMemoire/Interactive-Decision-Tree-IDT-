@@ -1,0 +1,5 @@
+export/js/assets
+export/json_tree
+bin
+.idea
+testing/*.js
